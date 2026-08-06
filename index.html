@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parth Maheshwari - Professional Profile</title>
+    <style>
+        /* Importing a classy font */
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            min-height: 100vh;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .profile-card {
+            background: linear-gradient(145deg, #ffffff, #f8fafc);
+            max-width: 900px;
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+            overflow: hidden;
+            position: relative;
+            border: 1px solid rgba(255, 215, 0, 0.2);
+        }
+
+        /* Classic Gold Header Accent */
+        .top-accent {
+            height: 6px;
+            background: linear-gradient(90deg, #d4af37, #f9e4a0, #d4af37);
+            width: 100%;
+        }
+
+        .content-wrapper {
+            padding: 40px 35px;
+        }
+
+        /* Header Section */
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            padding-bottom: 25px;
+            margin-bottom: 25px;
+            border-bottom: 1px solid #e2e8f0;
+            flex-wrap: wrap;
+        }
+
+        .photo-container {
+            flex-shrink: 0;
+            width: 140px;
+            height: 160px;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 4px solid #d4af37; /* GOLDEN BORDER */
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+            background-color: #e2e8f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .photo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .photo-placeholder {
+            color: #64748b;
+            font-size: 14px;
+            text-align: center;
+            padding: 10px;
+            font-weight: 500;
+        }
+
+        .header-info h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            font-weight: 700;
+            color: #0f172a;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+
+        .header-info .subtitle {
+            font-size: 18px;
+            color: #d4af37;
+            font-weight: 600;
+            margin-bottom: 15px;
+            letter-spacing: 0.5px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .contact-info span {
+            background-color: #f1f5f9;
+            padding: 8px 16px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 500;
+            color: #1e293b;
+            display: inline-flex;
+            align-items: center;
+            border: 1px solid #e2e8f0;
+        }
+
+        /* Section Styling */
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #0f172a;
+            display: inline-block;
+            border-bottom: 3px solid #d4af37;
+            padding-bottom: 5px;
+            margin-bottom: 18px;
+            letter-spacing: 1px;
+        }
+
+        .summary-text {
+            color: #475569;
+            line-height: 1.8;
+            font-size: 15px;
+            text-align: justify;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+        }
+
+        .info-box {
+            background: #ffffff;
+            padding: 18px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            border: 1px solid #f1f5f9;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .info-box:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.15);
+            border-color: #d4af37;
+        }
+
+        .info-box strong {
+            display: block;
+            font-size: 12px;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+
+        .info-box p {
+            color: #0f172a;
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        /* Lists and Badges */
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            background: #f8fafc;
+            padding: 14px 20px;
+            margin-bottom: 12px;
+            border-radius: 10px;
+            border-left: 4px solid #d4af37;
+            color: #334155;
+            font-weight: 500;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+        }
+
+        .badges-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .badge {
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: #f8fafc;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 500;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+            border: 1px solid #d4af37;
+        }
+
+        /* Bottom Signature */
+        .footer-note {
+            margin-top: 20px;
+            text-align: right;
+            font-size: 13px;
+            color: #94a3b8;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 20px;
+            font-weight: 300;
+        }
+
+        /* Responsive */
+        @media (max-width: 650px) {
+            .content-wrapper { padding: 25px 20px; }
+            .header { flex-direction: column; align-items: center; text-align: center; }
+            .contact-info { justify-content: center; }
+            .grid-container { grid-template-columns: 1fr 1fr; }
+            .header-info h1 { font-size: 30px; }
+            .badges-container { justify-content: center; }
+        }
+        
+        @media (max-width: 400px) {
+            .grid-container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <div class="top-accent"></div> <!-- Golden Line on Top -->
+        
+        <div class="content-wrapper">
+            
+            <!-- Header & Photo -->
+            <div class="header">
+                <div class="photo-container">
+                    <!-- YAHAN APNI PHOTO KA NAAM DAALEIN (jaise parth.jpg) -->
+                    <img src="c:\Users\Asus\Downloads\parth.jpg.jpeg" alt="Parth Maheshwari" onerror="this.style.display='none'; document.getElementById('ph').style.display='flex';">
+                    <div id="ph" class="photo-placeholder" style="display: none;">📸<br>Photo</div>
+                </div>
+                <div class="header-info">
+                    <h1>Parth Maheshwari</h1>
+                    <div class="subtitle">✦ BCom 2nd Year | Aspiring MBA Professional ✦</div>
+                    <div class="contact-info">
+                        <span>📍 Gopalpura Bypass, Jaipur</span>
+                        <span>📞 9875851107</span>
+                        <span>✉️ maheshwariparth1315@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Professional Summary -->
+            <div class="section">
+                <div class="section-title">Professional Summary</div>
+                <p class="summary-text">
+                    Dedicated BCom 2nd-year student with a stronghold in Accounting and Tally. 
+                    Passionate about management dynamics and corporate strategy. Equipped with modern 
+                    Digital Marketing skills and web development basics (HTML/CSS). Eager to leverage 
+                    this blend of traditional finance and modern tech to drive business growth. 
+                    Actively seeking corporate exposure to lay a strong foundation for my upcoming MBA journey.
+                </p>
+            </div>
+
+            <!-- Education & Technical Skills -->
+            <div class="section">
+                <div class="section-title">Education & Skills</div>
+                <div class="grid-container">
+                    <div class="info-box">
+                        <strong>Current Education</strong>
+                        <p>BCom (2nd Year) - Ongoing</p>
+                    </div>
+                    <div class="info-box">
+                        <strong>Schooling</strong>
+                        <p>10th & 12th (Commerce) - CBSE</p>
+                    </div>
+                    <div class="info-box">
+                        <strong>Technical Skills</strong>
+                        <p>HTML, CSS, Digital Marketing</p>
+                    </div>
+                    <div class="info-box">
+                        <strong>Core Software</strong>
+                        <p>Tally (Accounting)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certifications & Languages -->
+            <div class="section">
+                <div class="section-title">Certifications & Languages</div>
+                <div class="badges-container" style="margin-bottom: 15px;">
+                    <span class="badge">📜 RSCIT Certified</span>
+                    <span class="badge">📊 Tally Certified</span>
+                </div>
+                <div class="badges-container">
+                    <span class="badge">🇮🇳 Hindi (Native)</span>
+                    <span class="badge">🇬🇧 English (Professional)</span>
+                </div>
+            </div>
+
+            <!-- Interests & Hobbies -->
+            <div class="section">
+                <div class="section-title">Interests & Hobbies</div>
+                <div class="badges-container">
+                    <span class="badge">✈️ Travelling</span>
+                    <span class="badge">🍽️ Culinary Exploration</span>
+                    <span class="badge">🏏 Cricket</span>
+                    <span class="badge">⚽ Sports</span>
+                    <span class="badge">📖 Reading</span>
+                </div>
+            </div>
+
+            <!-- Career Objective -->
+            <div class="section" style="margin-bottom: 0;">
+                <div class="section-title">Career Objective</div>
+                <ul>
+                    <li>
+                        <strong>Management & Corporate Sector:</strong> Passionate about management-oriented roles. 
+                        My clear vision is to pursue an MBA and establish a successful career in the corporate sector. 
+                        As a fresher, I am ready to apply my accounting fundamentals and management interest to real-world challenges.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-note">
+                — Open to opportunities & corporate networking —
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
